@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Information about using rclone for personal Google Drive access from a desktop.">
+    <title>Personal Google Drive access with rclone</title>
+    <style>
+      :root {
+        color-scheme: light;
+        font-family: system-ui, sans-serif;
+        line-height: 1.6;
+        color: #202124;
+        background: #f8f9fa;
+      }
+      body {
+        max-width: 760px;
+        margin: 0 auto;
+        padding: 3rem 1.25rem;
+      }
+      main {
+        padding: 2rem;
+        background: #fff;
+        border: 1px solid #dadce0;
+        border-radius: 12px;
+      }
+      h1, h2 {
+        line-height: 1.25;
+      }
+      code {
+        overflow-wrap: anywhere;
+      }
+      a {
+        color: #1967d2;
+      }
+      @media (max-width: 480px) {
+        body {
+          padding: 1rem 0.75rem;
+        }
+        main {
+          padding: 1.25rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Personal Google Drive access with rclone</h1>
+      <p>
+        This application is for one person to connect their own Google Drive
+        account to <a href="https://rclone.org/">rclone</a> running on their
+        desktop. It is not a service for other users, and it does not provide
+        hosted file storage or a server-side connection to Google Drive.
+      </p>
+
+      <h2>Google account permissions</h2>
+      <p>These Google API scopes are requested to let rclone work with Drive files:</p>
+      <ul>
+        <li>
+          <code>https://www.googleapis.com/auth/docs</code> — view and manage
+          Google Docs documents.
+        </li>
+        <li>
+          <code>https://www.googleapis.com/auth/drive</code> — access and
+          manage Drive files, including reading, creating, editing, and deleting
+          files as directed by the account owner through rclone.
+        </li>
+        <li>
+          <code>https://www.googleapis.com/auth/drive.metadata.readonly</code>
+          — read Drive file metadata, such as names, types, and folder
+          information, to identify and list files.
+        </li>
+      </ul>
+      <p>
+        The account owner authorizes rclone and chooses what operations to run.
+        Google access tokens are used by rclone on the desktop to make requests
+        to Google; this website does not receive or store Drive files or tokens.
+      </p>
+
+      <h2>Privacy</h2>
+      <p>
+        Read the <a href="/privacy.html">privacy policy</a> for details about
+        data access and handling.
+      </p>
+    </main>
+  </body>
+</html>
